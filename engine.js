@@ -14,9 +14,9 @@ const activos = obtenerJugadoresActivos(jugadoresPrueba);
 console.log("Jugadores listos para torneo:", activos);
 
 const jugadoresPrueba = [
-  { id: 1, tag: "Jugador_A", checkIn: true, elo: 1080 },
-  { id: 2, tag: "Jugador_B", checkIn: false, elo: 1020 },
-  { id: 3, tag: "Jugador_C", checkIn: true, elo: 960 }
+  { id: 1, tag: "Jugador_A", checkIn: true, PSS: 1080 },
+  { id: 2, tag: "Jugador_B", checkIn: false, PSS: 1020 },
+  { id: 3, tag: "Jugador_C", checkIn: true, PSS: 960 }
 ];
 
 function obtenerJugadoresActivos(lista) {
